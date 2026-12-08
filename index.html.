@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Mechanical Engineering Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef3ff;
+            text-align: center;
+            padding: 30px;
+        }
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 600px;
+            margin: auto;
+        }
+        h1 { color: #1455a0; }
+        button {
+            background: #1455a0;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Projection of Points</h1>
+        <h2>Mechanical Engineering</h2>
+        <p>Welcome to my engineering learning website!</p>
+        <p>Learn Engineering Drawing step by step.</p>
+        <button onclick="alert('Welcome to Engineering!')">
+            Start Learning
+        </button>
+    </div>
+</body>
+</html>
